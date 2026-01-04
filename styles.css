@@ -1,0 +1,75 @@
+/* Style the top navigation bar */
+body {
+  background-color: rgb(167, 201, 240);
+}
+.navbar {
+  position: fixed;
+  top:0;
+  left:0;
+  right:0;
+  overflow: hidden; /* Hide overflow */
+  background-color: #dc387c; /* Dark background color */
+}
+
+/* Style the navigation bar links */
+.navbar a {
+  float: left; /* Make sure that the links stay side-by-side */
+  display: block; /* Change the display to block, for responsive reasons (see below) */
+  color: white; /* White text color */
+  text-align: center; /* Center the text */
+  padding: 14px 50px; /* Add some padding */
+  text-decoration: none; /* Remove underline */
+}
+
+/* Right-aligned link */
+.navbar a.right {
+  float: right; /* Float a link to the right */
+}
+
+/* Change color on hover/mouse-over */
+.navbar a:hover {
+  background-color: #18d17e; /* Grey background color */
+  color: black; /* Black text color */
+}
+
+
+.top {
+  margin-top: 60px; /* Add a top margin to avoid content overlay */
+}
+
+.irl {
+  margin-top: 50px; /* Add a top margin to avoid content overlay */
+}
+
+.footer {
+  position: fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  padding: 20px; /* Some padding */
+  text-align: center; /* Center text*/
+  background: #8b5ba4; /* Grey background */
+}
+.footer a:link {
+  color: pink;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.footer a:visited {
+  color: #dc387c;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+.footer a:active {
+  color: rgb(221, 0, 255);
+  background-color: transparent;
+  text-decoration: underline;
+}
